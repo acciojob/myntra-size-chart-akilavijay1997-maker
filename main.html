@@ -4,13 +4,83 @@
 
 <head>
 	<link rel="stylesheet" href="styles.css">
+	<style>
+		 table {
+    border-collapse: collapse;
+    width: 600px;
+    font-family: Arial, sans-serif;
+    text-align: right;
+  }
+  th, td {
+    border: 1px solid #333;
+    padding: 8px 12px;
+  }
+  /* Header Row */
+  thead th {
+    background-color: #b03a3a;
+    color: white;
+    text-align: left;
+  }
+  thead th:not(:first-child) {
+    text-align: left;
+  }
+  /* First Column - Part names */
+  tbody td:first-child {
+    text-align: left;
+    font-weight: bold;
+  }
+  /* Row Colors like in image */
+  tbody tr:nth-child(1) {
+    background-color: #e8a0a0;
+  }
+  tbody tr:nth-child(2) {
+    background-color: #fdecea;
+  }
+  tbody tr:nth-child(3) {
+    background-color: #d9d9d9;
+  }	
+		
+	</style>
 </head>
 
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
-
+	<table>
+		<thead>
+			<tr>
+				<th>Part</th>
+				<th>XL</th>
+				<th>S</th>
+				<th>M</th>
+				<th>L</th>
+				<th>XL</th>
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<td>Waist</td>
+				<td>25</td>
+				<td>28</td>
+				<td>30</td>
+				<td>31</td>
+				<td>32</td>
+			</tr>
+			<tr>
+				<td>Chest</td>
+				<td>34</td>
+				<td>34</td>
+				<td>38</td>
+				<td>40</td>
+				<td>41</td>
+			</tr>
+			<tr>
+				<td>Sleeve</td>
+				<td>23</td>
+				<td>24</td>
+				<td>24</td>
+				<td>25</td>
+				<td>25</td>
+			</tr>
+		</tbody>
+	</table>
 </body>
-
 </html>
